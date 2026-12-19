@@ -1,5 +1,5 @@
 // shell cache only: downloads live in their own cache (quran-audio-v1) and must never be deleted here
-const CACHE = 'quran-shell-v13';
+const CACHE = 'quran-shell-v14';
 // Only small files are precached. The page, stylesheet and fonts are already
 // fetched by the page itself; precaching them here downloaded everything twice
 // on a cold open. They are cached at runtime on first use instead.
