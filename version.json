@@ -1,0 +1,9 @@
+{
+  "version": "1.9.0",
+  "app": "1.5",
+  "appCode": 6,
+  "released": "2026-12-19",
+  "changelog": "نسخة معاينة: المشغّل مش بيغطي الصفحة، دوسة السورة بتفتح القراءة، انتقال لصفحة أو جزء برقم، علامة على الآية، تباين أوضح وخطوط أكبر، وزرار الرجوع بيرجع للقايمة.",
+  "apk_url": "https://github.com/midoeldabb3/quran/releases/latest/download/quran.apk",
+  "web_url": "https://midoeldabb3.github.io/quran/"
+}
